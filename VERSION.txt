@@ -1,0 +1,2 @@
+Feather Server v26.1
+Optimized high-performance Paper fork.
